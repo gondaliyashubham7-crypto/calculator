@@ -3,7 +3,6 @@
 <head>
     <meta charset="UTF-8">
     <title>Advanced Calculator</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -38,29 +37,6 @@
     </div>
 </div>
 
-<script>
-let display = document.getElementById("display");
-
-function appendValue(value) {
-    display.value += value;
-}
-
-function clearDisplay() {
-    display.value = "";
-}
-
-function backspace() {
-    display.value = display.value.slice(0, -1);
-}
-
-function calculate() {
-    try {
-        let expression = display.value.replace('%', '/100');
-        display.value = eval(expression);
-    } catch {
-        display.value = "Error";
-    }
-}
-</script>
+<script src="script.js"></script>
 </body>
 </html>
