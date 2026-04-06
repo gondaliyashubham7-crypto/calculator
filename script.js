@@ -20,3 +20,7 @@ function calculate() {
         display.value = "Error";
     }
 }
+
+button {
+    touch-action: manipulation;
+}
